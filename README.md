@@ -191,4 +191,3 @@ Smart-Job-Application-Tracker/
 └── README.md
 ```
 
-*Note: The structure above illustrates the intended organization. Adjust folder

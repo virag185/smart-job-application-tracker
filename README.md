@@ -22,3 +22,6 @@ Application list query parameters: `page` (zero based), `size`, `search`, `statu
 ## Notes
 
 Register a new account to get started. The API uses BCrypt password hashing and signed JWT bearer tokens. Set a unique, strong `JWT_SECRET` before deployment; do not commit `.env`. The keyword skill matcher is a lightweight helper, not an automated hiring assessment.
+<img width="1917" height="913" alt="image" src="https://github.com/user-attachments/assets/d2daae1b-9629-42df-a122-a84fa1cd63d7" />
+<img width="1917" height="913" alt="Screenshot 2026-12-09 200323" src="https://github.com/user-attachments/assets/81346a8f-9067-49f0-b5f7-60fb6020a26c" />
+
